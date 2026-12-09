@@ -48,6 +48,13 @@ cp examples/broker.json ~/.config/homelab-broker/broker.json   # then edit
 node cli.mjs tools                # sanity check
 ```
 
+If you want `homelab` on your PATH, symlink it rather than copying it, so Node
+still finds `node_modules` next to the server:
+
+```sh
+ln -s "$PWD/cli.mjs" ~/.local/bin/homelab
+```
+
 Then point the client at it. OpenCode, on a machine that is not the door, over
 SSH stdio:
 
