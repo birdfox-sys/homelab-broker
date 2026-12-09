@@ -1,0 +1,39 @@
+{
+  "defaults": {
+    "machine": "pi",
+    "swarm_machine": "desk",
+    "from_machine": "pi"
+  },
+  "agent": "build",
+  "remote_agent": "build",
+  "hosts": {
+    "pi": {
+      "kind": "local",
+      "note": "the door: the one machine that holds the keys"
+    },
+    "desk": {
+      "kind": "windows",
+      "note": "main desktop",
+      "ssh": "desk"
+    },
+    "laptop": {
+      "kind": "linux",
+      "note": "arch laptop",
+      "ssh": "laptop"
+    }
+  },
+  "opencode": {
+    "pi": {
+      "kind": "local",
+      "note": "OpenCode on the door"
+    },
+    "desk": {
+      "kind": "windows",
+      "host": "desk"
+    },
+    "laptop": {
+      "kind": "linux",
+      "host": "laptop"
+    }
+  }
+}

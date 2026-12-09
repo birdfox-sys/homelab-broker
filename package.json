@@ -1,0 +1,36 @@
+{
+  "name": "homelab-broker",
+  "version": "1.0.0",
+  "description": "One MCP server for a small lab: hosts, exec, agent sessions and a swarm board, over SSH stdio.",
+  "type": "module",
+  "bin": {
+    "homelab-broker": "index.mjs",
+    "homelab": "cli.mjs"
+  },
+  "main": "index.mjs",
+  "files": [
+    "index.mjs",
+    "config.mjs",
+    "cli.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node index.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "homelab",
+    "ssh",
+    "opencode"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  }
+}
